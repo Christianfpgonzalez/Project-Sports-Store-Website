@@ -1,0 +1,720 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+h1 {font-size: 3.5em;
+    font-weight: bold;
+}
+h2 {font-size: 2.7em;
+    font-weight: bold;
+}
+h3 {font-size: 1.8em;
+    font-weight: bold;
+}
+p {font-size: 1.75em;}
+
+.notification {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.warning {
+    background-color: red;
+}
+
+.success {
+    background-color: green; 
+}
+
+
+/*Inicio */
+button {
+    margin: 5px;
+    font-size: 1.25em;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 10px;
+    border: 1.5px solid black;
+    box-shadow: 2px 2px 10px black;
+    color: white;
+    background-color: rgba(74, 111, 191, 0.8);
+}
+
+button:hover {
+    background-color: rgba(10, 84, 242, 0.8);
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.color-FutChamps {
+    color: blue;
+    font-weight: bold;
+}
+
+.color-Ronaldo {
+    color: red;
+    font-weight: bold;
+}
+
+.color-Kevin {
+    color: yellow;
+    font-weight: bold;
+}
+
+.color-Pele {
+    color: green;
+    font-weight: bold;
+}
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header a {
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black
+}
+
+header a:hover {
+    color: rgba(10, 84, 242, 0.8);
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    color: white;
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+    ,url("https://misionescuatro.com/wp-content/uploads/2022/12/messi-campeon-del-mundo_1440x810_wmk.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#hero h1 {
+    color: white;
+}
+
+#somos .container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    text-align: center;
+    padding: 120px 12px;
+}
+
+#productos {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    text-align: center;
+    color: white;
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+        
+    ,url("https://images5.alphacoders.com/571/thumb-1920-571559.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#productos h2 {
+    margin-top: 0;
+}
+
+#productos .container {
+    padding: 120px 5px;
+}
+
+#productos p {
+    display: none;
+}
+
+#productos .carta {
+    padding: 50px;
+    background-position: center center;
+    background-size: cover;
+    margin: 3.5px;
+    border-radius: 10px;
+}
+
+.carta:first-child {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+    ,url("https://the18.com/sites/default/files/feature-images/WSS_Jerseys02.jpg");
+}
+
+.carta:nth-child(2) {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+    ,url("https://i.pinimg.com/originals/c1/95/82/c19582cedb26587834e0049e28e8cec4.jpg");
+}
+
+.carta:nth-child(3) {
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+    ,url("https://file.hstatic.net/1000061481/file/be_choi_da_bong_can_chuan_bi_nhung_gi_93c0dd8002424271ba3d6dffd36e61b3.jpg");
+}
+
+#colabI .container {
+    text-align: center;
+    padding: 120px 12px;
+}
+
+#colabI .img-container img {
+    width: 750px; 
+    height: auto; 
+    margin: 50px;
+}
+
+/*Inicio */
+
+
+/*Formulario Contacto */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-control {
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.container {
+    padding-top: 50px;
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+/*Formulario Contacto*/
+
+
+/*Colaboraciones */
+#Colabs .container {
+    text-align: center;
+    padding: 120px 12px;
+}
+
+#Colaboraciones {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    color: white;
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+    ,url("https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0909%2Fr906715_1291x726_16-9.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#Colaboraciones h1 {
+    color: white;
+    font-weight: bold;
+    font-size: 85px;
+}
+
+/*Messi */
+#Argentina .container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 45vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-image:url("https://turismo.org/wp-content/uploads/2010/10/Bandera-de-Argentina-760x500.png");
+}
+
+#Messi .container {
+    display: flex;
+    justify-content: center;
+}
+
+#Messi .texto {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    width: 60%;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#Messi .img-container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    background-image: url("https://wallpapercave.com/wp/wp8920006.jpg");
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+    width: 450px;
+}
+/*Messi */
+
+/*CR7 */
+#Portugal .container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 45vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-image:url("https://th.bing.com/th/id/R.31ddc3053885dbbbd938cc975bef5b99?rik=iHPr4%2bjlqbzS9g&pid=ImgRaw&r=0");
+}
+
+#CR7 .container {
+    display: flex;
+    justify-content: center;
+}
+
+#CR7 .texto {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    width: 60%;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#CR7 .img-container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    background-image: url("https://media.gq.com.mx/photos/5be9cd36a18d220fdebf8ac1/1:1/w_3840%2cc_limit/polemica_salida_cristiano_ronaldo__220.jpg");
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+    width: 450px;
+}
+/*CR7 */
+
+/*Kevin De Bruyne*/
+#Belgica .container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 45vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-image:url("https://4.bp.blogspot.com/-EuCUWGAL31o/Wrz-VugLn_I/AAAAAAAAC4Q/nfgUh-ZRM_wLdh9wmK8OmBDsiR3wDkKzQCLcBGAs/w1200-h630-p-k-no-nu/la-bandera-de-belgica.png");
+}
+
+#KV17 .container {
+    display: flex;
+    justify-content: center;
+}
+
+#KV17 .texto {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    width: 60%;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#KV17 .img-container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    background-image: url("https://th.bing.com/th/id/R.9dd72020ebed1e9cc5fb604a85fc219a?rik=nb1gEdGiYTpC%2fg&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+    width: 450px;
+}
+/*Kevin De Bruyne */
+/*Colaboraciones */
+
+/*Idolos */
+#Idolos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    color: white;
+    background-image: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+        )
+    ,url("https://www.almowaten.net/wp-content/uploads/%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#Idolos h1 {
+    color: white;
+    font-weight: bold;
+    font-size: 85px;
+}
+
+#Idols .container {
+    text-align: center;
+    padding: 120px 12px;
+}
+
+/*Maradona */
+#Maradona .container {
+    display: flex;
+    justify-content: center;
+}
+
+#Maradona .texto {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    width: 60%;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#Maradona .img-container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    background-image: url("https://odia.ig.com.br/_midias/jpg/2020/11/25/1200x1920/1_000_8vv4ul-20583981.jpg");
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+    width: 450px;
+}
+/*Maradona */
+
+/*Pele */
+#Brasil .container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 45vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-image:url("https://static.vecteezy.com/system/resources/previews/002/431/840/original/illustration-of-the-brazil-flag-free-vector.jpg");
+}
+
+#Pele .container {
+    display: flex;
+    justify-content: center;
+}
+
+#Pele .texto {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    width: 60%;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#Pele .img-container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    background-image: url("https://th.bing.com/th/id/R.6b54972ea28b4c297c4323cdf811a652?rik=Ho3tdoLGYrNMbg&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+    width: 450px;
+}
+/*Pele */
+
+/* Franz */
+#Alemania .container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 45vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-image:url("https://flagcdn.com/w2560/de.jpg");
+}
+
+#Franz .container {
+    display: flex;
+    justify-content: center;
+}
+
+#Franz .texto {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+
+    width: 60%;
+    text-align: initial;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#Franz .img-container {
+    /*Animacion Scroll */
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+    
+    background-image: url("https://e0.365dm.com/12/06/1600x900/Franz-Beckenbauer-Hamburg_2786758.jpg?20130525165011");
+    background-size: cover;
+    background-position: center center;
+    height: 500px;
+    width: 450px;
+}
+/* Franz */
+
+/*Idolos */
+
+/*Animacion Scroll */
+@keyframes show {
+    from {
+        opacity: 0;
+        scale: 25%;
+    }
+
+    to {
+        opacity: 1;
+        scale: 100%;
+    }
+}
+
+img {
+    view-timeline-name: --image;
+    view-timeline-axis: block;
+    animation-timeline: --image;
+    animation-name: show;
+    animation-range: entry 25% cover 30%;
+    animation-fill-mode: both;
+}
+/*Animacion Scroll */
